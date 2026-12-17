@@ -18,6 +18,11 @@ const routes = [
     name: 'About',
     component: () => import('../views/public/About.vue')
   },
+  {
+    path: '/ai',
+    name: 'AiChat',
+    component: () => import('../views/public/AiChat.vue')
+  },
   // ---- 登录 ----
   {
     path: '/login',
